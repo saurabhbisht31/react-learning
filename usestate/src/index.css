@@ -1,0 +1,30 @@
+*{
+  margin: 0 ; 
+  padding:0 ; 
+  box-sizing:border-box; 
+  font-famlily:'helvetica neue';
+
+}
+html,
+body{
+  height:100%; 
+  weight:100%; 
+
+}
+button{
+  padding:10px  20px; 
+  margin:20px; 
+  background-color: aquamarine;
+  border-radius:10px; 
+  
+
+}
+h1{
+  background-color:gainsboro ; 
+  padding:10px 70px; 
+  border-radius: 10px;
+  margin:20px ; 
+  background-color: aqua;
+
+  width:fit-content
+}
